@@ -218,6 +218,16 @@ const publications = [
     category: "Fiction"
   },
   {
+    id: 25,
+    title: "Tim the Immortal Giraffe Gets a Baklava",
+    publication: "Ferocious Quarterly: Purple Halves, No. 2",
+    year: 2010,
+    type: "fiction" as const,
+    abstract: "A work of fabulist literary fiction featuring Tim, the immortal giraffe, in another episode from his long and improbable life.",
+    downloadUrl: "/Tim_Gets_A_Baklava.pdf",
+    category: "Fiction"
+  },
+  {
     id: 19,
     title: "Hardware",
     publication: "The Sycamore Review, Vol. 10, No. 2",
