@@ -223,7 +223,7 @@ const publications = [
     publication: "Ferocious Quarterly: Purple Halves, No. 2",
     year: 2010,
     type: "fiction" as const,
-    abstract: "A work of fabulist literary fiction featuring Tim, the immortal giraffe, in another episode from his long and improbable life.",
+    abstract: "A fabulist story in which Tim observes a young couple in love as they are moved by a tender sight, in a 15th Century warehouse.",
     downloadUrl: "/Tim_Gets_A_Baklava.pdf",
     category: "Fiction"
   },
