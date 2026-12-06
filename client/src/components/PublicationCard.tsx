@@ -79,7 +79,7 @@ export default function PublicationCard({
           </Badge>
         </div>
         
-        <h3 className="font-serif text-lg font-semibold leading-tight text-foreground">
+        <h3 className="font-serif text-lg font-semibold leading-tight text-foreground [font-variant-ligatures:no-common-ligatures]">
           {renderTextWithItalics(title)}
         </h3>
         
