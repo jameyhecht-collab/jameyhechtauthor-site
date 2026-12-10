@@ -11,7 +11,21 @@ export default function ManuscriptShowcase() {
           className="w-full h-auto"
         />
 
-        <div className="flex flex-wrap justify-center gap-3 mt-8">
+        <div className="flex justify-center mt-8">
+          <Button
+            variant="outline"
+            onClick={() => {
+              window.open("/why-read-into-theism.html", "_blank");
+            }}
+            className="hover-elevate active-elevate-2 w-full sm:w-3/4 h-12 text-lg font-semibold"
+            data-testid="button-why-read"
+          >
+            <BookOpen className="mr-2 h-5 w-5" />
+            Why Read This Book?
+          </Button>
+        </div>
+
+        <div className="flex flex-wrap justify-center gap-3 mt-4">
           <Button
             variant="outline"
             onClick={() => {
